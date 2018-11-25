@@ -79,11 +79,11 @@ w = writable  <br />
 x = executable (file) or searchable (directory)  <br />
 _Group permissions_  <br />
 r = readable  <br />
-- = NOT writable  <br />
+\- = NOT writable  <br />
 x = executable or searchable  <br />
 _Other permissions_  <br />
 r = readable  <br />
-- = NOT writable  <br />
+\- = NOT writable  <br />
 x = executable or searchable  <br />
 @ = extended file attributes for extra description  <br />  <br />
 
@@ -104,7 +104,7 @@ Using the "mkdir" command and navigation commands, create directories with the f
 
 Tab: the tab key will automatically fill in file or directory names in your working directory once you start typing. If there are more than one file that begin with the same letter, you need to keep typing until they differentiate and then use tab.
 
-*: the asterisk is a wildcard indictor. More on this later. <br />
+\*: the asterisk is a wildcard indictor. More on this later. <br />
 
 **Moving a file** <br />
 `$ mv <path/to/filename> <newpath/to/filename>` <br />

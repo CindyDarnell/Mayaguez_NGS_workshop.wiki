@@ -1,4 +1,4 @@
-# Data Processing
+# Data Processing: raw .fastq data
 
 Download __Data__ folder from Google Drive link below: <br />
 [Click this link to download Data (700 MB)](https://drive.google.com/open?id=1DcNK1VihRppM1qUOMa1Qix4jYYIunIc_) <br />

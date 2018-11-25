@@ -71,21 +71,21 @@ Back to "ls". Looking through the manual, the -l option seemed pretty interestin
 
 <img src="https://drive.google.com/uc?id=13UXqWkvcfNOOAkusK0I1dScI0JJQhTpe" width="750">
 
-**drwxr-xr-x@**
-d = directory
-_Owner permissions_
-r = readable
-w = writable
-x = executable (file) or searchable (directory)
-_Group permissions_
-r = readable
-- = NOT writable
-x = executable or searchable 
-_Other permissions_
-r = readable
-- = NOT writable
-x = executable or searchable 
-@ = extended file attributes for extra description
+**drwxr-xr-x@**  <br />
+d = directory  <br />
+_Owner permissions_  <br />
+r = readable  <br />
+w = writable  <br />
+x = executable (file) or searchable (directory)  <br />
+_Group permissions_  <br />
+r = readable  <br />
+- = NOT writable  <br />
+x = executable or searchable  <br />
+_Other permissions_  <br />
+r = readable  <br />
+- = NOT writable  <br />
+x = executable or searchable  <br />
+@ = extended file attributes for extra description  <br />  <br />
 
 We don't need all this information now, but if we want to write protect something in the future, now we know how to read the file mode. We can also see which of my directories are hogging up my memory!
 

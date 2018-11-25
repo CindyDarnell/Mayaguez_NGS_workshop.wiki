@@ -33,22 +33,38 @@ Unzipping the file made a new directory, __Data__. If we had known this ahead of
 
 1. Move all .fastq.gz files from the new __Data__ directory back to our original __raw_data__ directory.
 1. Rename your files based on the table below so we know what we are working with.
-<br />
 
+Can you do both changes in one command?
+<br />
 **Sample and filenames**
 
-| Strain | IP or WCE | Replicate | File                               |
-| ------ | --------- | --------- | ---------------------------------- |
-| parent | WCE       | 1         | 4774_G5_S78_L004_R1_001.fastq.gz   |
-| parent | IP        | 1         | 4774_H3_S63_L004_R1_001.fastq.gz   |
-| ΔtrmB  | WCE       | 1         | 4774_D3_S59_L004_R1_001.fastq.gz   |
-| ΔtrmB  | IP        | 1         | 4774_C5_S74_L004_R1_001.fastq.gz   |
-| ΔtrmB  | WCE       | 2         | 4774_D12_S130_L004_R1_001.fastq.gz |
-| ΔtrmB  | IP        | 2         | 4774_B4_S65_L004_R1_001.fastq.gz   |
+| Strain | Sample | Replicate | File                               |
+| ------ | ------ | --------- | ---------------------------------- |
+| parent | WCE    | 1         | 4774_G5_S78_L004_R1_001.fastq.gz   |
+| parent | IP     | 1         | 4774_H3_S63_L004_R1_001.fastq.gz   |
+| ΔtrmB  | WCE    | 1         | 4774_D3_S59_L004_R1_001.fastq.gz   |
+| ΔtrmB  | IP     | 1         | 4774_C5_S74_L004_R1_001.fastq.gz   |
+| ΔtrmB  | WCE    | 2         | 4774_D12_S130_L004_R1_001.fastq.gz |
+| ΔtrmB  | IP     | 2         | 4774_B4_S65_L004_R1_001.fastq.gz   |
 
 ### A note on file naming
 Notice that all the file names and directories so far do not have spaces in them. Spaces are a pain. Spaces mean something. Spaces separate things we don't want to separate. So replace all spaces in your file and directory names with an underscore. You will thank yourself later!
 <br />
+
+I've renamed my files with the following structure: strain+replicate _ sample.fastq.gz <br />
+You can use whatever convention you like, but make sure you are consistent throughout. 
+
+<img src="https://drive.google.com/uc?id=17e_DRcUrWKM6iwWOcNQI0WQ5szVLl7SZ" width="750"> <br />
+Let's get rid of the __Data__ directory now using the "rm" command. Remember, you will need to use a flag to remove a directory. <br />
+<img src="https://drive.google.com/uc?id=186Ors4mfKUaXsFrdWQQI-2gwqRElG5-i" width="750"> <br />
+
+Now we are ready to go. We uncompressed the downloaded file, but notice all our individual files are still compressed, this time using the gzip form. Let's unzip them using the wildcard again. <br />
+
+`$ gunzip *.fastq.gz` <br />
+You can also use `$ gunzip *.gz` and you will get the same result. Remember that there are multiple ways to get a solution.
+
+
+
 
 
 

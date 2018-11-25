@@ -1,0 +1,55 @@
+# Data Processing
+
+Download __Data__ folder from Google Drive link below: <br />
+[Click this link to download Data (700 MB)](https://drive.google.com/open?id=1DcNK1VihRppM1qUOMa1Qix4jYYIunIc_) <br />
+
+This folder includes the raw data straight from the Illumina sequencer. <br />
+Ex.  4774_B4_S65_L004_R1_001.fastq.gz
+* 4774 is the order number.
+* B4 is the sample name.
+* S65 is the sample number based on how the samples were loaded.
+* L004 is the lane number.
+* R1 is the read number. We are looking at single-read data, so all our samples will be R1. Paired-end runs will have R1 and R2 files.
+* The last part is always 001.
+<br />
+
+Your data file probably downloaded to your __Downloads__ directory. If that's the case, we can move it to our __raw_data__ directory using the "mv" command. You can also use "cp" if you don't want to change the original file. This is something we practice so we don't lose all our data if we make a mistake during processing. However, our data is backed up on Google Drive, so you don't have to worry about storing the information in two places, especially since the files are so big. <br />
+
+Alright, let's check our __raw_data__ directory <br />
+
+<img src="https://drive.google.com/uc?id=1gDZu0PVft803YFqyT08WJBRoA9F3Nq2j" width="750"> <br />
+
+Looks good! Let's unzip and go! <br />
+
+`$ unzip *.zip` <br />
+
+Remember the asterisk wildcard? This command will unzip every .zip file in the directory we are in. Since we only have 1 file and I'm too lazy to type extra letters, this will work out fine. However, use the wildcard with caution if you have a bunch of files in a directory. <br />
+
+<img src="https://drive.google.com/uc?id=1__2A_NSi5NzjHg19MWyOohfVvrr2iBht" width="750"> <br />
+
+Unzipping the file made a new directory, __Data__. If we had known this ahead of time, we could have used it in our original directory tree. But no problem, we know how to move files around now!
+
+## Activity 
+
+1. Move all .fastq.gz files from the new __Data__ directory back to our original __raw_data__ directory.
+1. Rename your files based on the table below so we know what we are working with.
+<br />
+
+**Sample and filenames**
+
+| Strain | IP or WCE | Replicate | File                               |
+| ------ | --------- | --------- | ---------------------------------- |
+| parent | WCE       | 1         | 4774_G5_S78_L004_R1_001.fastq.gz   |
+| parent | IP        | 1         | 4774_H3_S63_L004_R1_001.fastq.gz   |
+| ΔtrmB  | WCE       | 1         | 4774_D3_S59_L004_R1_001.fastq.gz   |
+| ΔtrmB  | IP        | 1         | 4774_C5_S74_L004_R1_001.fastq.gz   |
+| ΔtrmB  | WCE       | 2         | 4774_D12_S130_L004_R1_001.fastq.gz |
+| ΔtrmB  | IP        | 2         | 4774_B4_S65_L004_R1_001.fastq.gz   |
+
+### A note on file naming
+Notice that all the file names and directories so far do not have spaces in them. Spaces are a pain. Spaces mean something. Spaces separate things we don't want to separate. So replace all spaces in your file and directory names with an underscore. You will thank yourself later!
+<br />
+
+
+
+

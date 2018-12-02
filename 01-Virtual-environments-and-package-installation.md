@@ -1,4 +1,7 @@
 # Creating a virtual environment and installing packages with Anaconda
+
+###
+
 Before starting, make sure your machine has
 * [Python2 and Python3](https://www.python.org/)
 * [Anaconda](https://www.anaconda.com/download/)

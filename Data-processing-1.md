@@ -78,20 +78,22 @@ You can find more information about quality scores [here](http://drive5.com/usea
 
 <br /> <br />
 Now, we could look at the quality of each individual sequence ... for all 2,590,685 reads in this file alone... <br />
-OR we could make the [Trim Galore](https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/) package do it for us: <br />
 
-`trim_galore <filename.fastq>` <br />
-This will put the quality reports in the same directory (raw_data) that we are in. However, we made a nice reports directory for this purpose, so let's look at the --help option  
+OR we could make the [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) package do it for us.
+When using a new package, you can find the command format by calling on the "help" flag. <br />
+<img src="https://drive.google.com/uc?id=1eVZQXSJ8nnjiBQxBZYXEZR8mD6D8niOw" width="750"> <br />
 
-<img src="https://drive.google.com/uc?id=1ihu0C7CLvnbDJwtHqRiiKQoJCZreCmqt" width="1000"> <br />
+`$ fastqc <filename1.fastq>` <br />
+We can also direct the output files to our reports directory using the -o flag. We can also take advantage of the asterisk wildcard to run all six samples sequentially with a single command. <br />
+`$ fastqc *.fastq -o ./reports`
+FastQC is nice in that it updates the status and tells you when each sample is complete. Not all packages will do this. You can tell the process is finished if your username pops up ready for a new command. <br />
+<img src="https://drive.google.com/uc?id=1zHGFgSKbVGUCGleaLdKvTHVSTnQ2eKt-" width="750"> <br />
 
-There are a lot of options here. Trim Galore is really good at figuring out what kind of .fastq file, so we do not need to specify. But there is an option to move the output files to our reports directory. I'm also going to use the asterisk wildcard to tell Trim Galore to process all the files with the extension .fastq <br />
-`$ trim_galore *.fastq -o ./reports` <br />
+Cool, let's check out our reports
+`$ cd reports` <br />
+`$ ls` <br />
+`$ open <filename1_fastqc.html` <br />
 
-<img src="https://drive.google.com/uc?id=1OKLyWysHNRZnhGgz5KDHMcfcTU89snHo" width="1000"> <br />
-
-We will know when a process is finished because our username will pop up ready for the next command. <br />
-<img src="https://drive.google.com/uc?id=1KtQ4xB9s3YYcxHFfYOI5-jG0lNVVFcXc" width="750"> <br />
 
 
 

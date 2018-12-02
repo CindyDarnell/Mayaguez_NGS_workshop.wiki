@@ -1,3 +1,7 @@
+# Data processing 2: trimming and aligning reads
+
+###
+
 We will use the [Trim Galore](https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/) package to remove adapter sequences: <br />
 
 `trim_galore <filename.fastq>` <br />

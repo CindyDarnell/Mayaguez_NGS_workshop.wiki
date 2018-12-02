@@ -35,7 +35,7 @@ Unzipping the file made a new directory, __Data__. If we had known this ahead of
 1. Rename your files based on the table below so we know what we are working with.
 
 Can you do both changes in one command?
-<br />
+<br /> <br />
 **Sample and filenames**
 
 | Strain | Sample | Replicate | File                               |
@@ -61,7 +61,38 @@ Let's get rid of the __Data__ directory now using the "rm" command. Remember, yo
 Now we are ready to go. We uncompressed the downloaded file, but notice all our individual files are still compressed, this time using the gzip form. Let's unzip them using the wildcard again. <br />
 
 `$ gunzip *.fastq.gz` <br />
-You can also use `$ gunzip *.gz` and you will get the same result. Remember that there are multiple ways to get a solution.
+You can also use `$ gunzip *.gz` and you will get the same result. Remember that there are multiple ways to get a solution. I prefer to be conservative when it comes to file extensions.
+
+<img src="https://drive.google.com/uc?id=1f4SwKlg-W5jSz9bBrOWDQ0mqZS47BLps" width="750"> <br />
+
+### The .fastq file
+The .fastq file is all the sequencing data from that sample (indicated by the index adapter(s)). These files are a manageable size, but if you are looking at RNA-seq data, for example, the files will be huge and your machine will take a while to open them. The .fastq file, and almost all other files we will be working with, can be opened in a simple text editor. On Mac OSX, the "TextEdit" programs will work (with a caveat if you do any file *editing* - more on this later) <br />
+
+<img src "https://drive.google.com/uc?id=1nGn5Rpb1VO6RI1kveBczprOzxvFm3olG" width="750"> <br />
+
+What are we looking at here? There are some parts that look like DNA, but also a bunch of other letters and symbols. <br />
+
+<img src "https://drive.google.com/uc?id=1nGAeS4DLfZjgjnGLro_6q3BR6DN6oOyN" width="750"> <br />
+
+You can find more information about quality scores [here](http://drive5.com/usearch/manual/quality_score.html).
+
+<br /> <br />
+Now, we could look at the quality of each individual sequence ... for all 2,590,685 reads in this file alone... <br />
+OR we could make the [Trim Galore](https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/) package do it for us: <br />
+
+`trim_galore <filename.fastq>` <br />
+This will put the quality reports in the same directory (raw_data) that we are in. However, we made a nice reports directory for this purpose, so let's look at the --help option  
+
+<img src "https://drive.google.com/uc?id=1ihu0C7CLvnbDJwtHqRiiKQoJCZreCmqt" width="1000"> <br />
+
+There are a lot of options here. Trim Galore is really good at figuring out what kind of .fastq file, so we do not need to specify. But there is an option to move the output files to our reports directory. I'm also going to use the asterisk wildcard to tell Trim Galore to process all the files with the extension .fastq <br />
+`$ trim_galore *.fastq -o ./reports` <br />
+
+<img src "https://drive.google.com/uc?id=1OKLyWysHNRZnhGgz5KDHMcfcTU89snHo" width="1000"> <br />
+
+
+
+
 
 
 

@@ -90,6 +90,13 @@ There are a lot of options here. Trim Galore is really good at figuring out what
 
 <img src="https://drive.google.com/uc?id=1OKLyWysHNRZnhGgz5KDHMcfcTU89snHo" width="1000"> <br />
 
+We will know when a process is finished because our username will pop up ready for the next command. <br />
+<img src="https://drive.google.com/uc?id=1KtQ4xB9s3YYcxHFfYOI5-jG0lNVVFcXc" width="750"> <br />
+
+
+
+
+
 
 
 

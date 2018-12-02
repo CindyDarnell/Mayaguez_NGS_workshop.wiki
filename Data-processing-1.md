@@ -68,11 +68,11 @@ You can also use `$ gunzip *.gz` and you will get the same result. Remember that
 ### The .fastq file
 The .fastq file is all the sequencing data from that sample (indicated by the index adapter(s)). These files are a manageable size, but if you are looking at RNA-seq data, for example, the files will be huge and your machine will take a while to open them. The .fastq file, and almost all other files we will be working with, can be opened in a simple text editor. On Mac OSX, the "TextEdit" programs will work (with a caveat if you do any file *editing* - more on this later) <br />
 
-<img src "https://drive.google.com/uc?id=1nGn5Rpb1VO6RI1kveBczprOzxvFm3olG" width="750"> <br />
+<img src="https://drive.google.com/uc?id=1nGn5Rpb1VO6RI1kveBczprOzxvFm3olG" width="750"> <br />
 
 What are we looking at here? There are some parts that look like DNA, but also a bunch of other letters and symbols. <br />
 
-<img src "https://drive.google.com/uc?id=1nGAeS4DLfZjgjnGLro_6q3BR6DN6oOyN" width="750"> <br />
+<img src="https://drive.google.com/uc?id=1nGAeS4DLfZjgjnGLro_6q3BR6DN6oOyN" width="750"> <br />
 
 You can find more information about quality scores [here](http://drive5.com/usearch/manual/quality_score.html).
 
@@ -83,12 +83,12 @@ OR we could make the [Trim Galore](https://www.bioinformatics.babraham.ac.uk/pro
 `trim_galore <filename.fastq>` <br />
 This will put the quality reports in the same directory (raw_data) that we are in. However, we made a nice reports directory for this purpose, so let's look at the --help option  
 
-<img src "https://drive.google.com/uc?id=1ihu0C7CLvnbDJwtHqRiiKQoJCZreCmqt" width="1000"> <br />
+<img src="https://drive.google.com/uc?id=1ihu0C7CLvnbDJwtHqRiiKQoJCZreCmqt" width="1000"> <br />
 
 There are a lot of options here. Trim Galore is really good at figuring out what kind of .fastq file, so we do not need to specify. But there is an option to move the output files to our reports directory. I'm also going to use the asterisk wildcard to tell Trim Galore to process all the files with the extension .fastq <br />
 `$ trim_galore *.fastq -o ./reports` <br />
 
-<img src "https://drive.google.com/uc?id=1OKLyWysHNRZnhGgz5KDHMcfcTU89snHo" width="1000"> <br />
+<img src="https://drive.google.com/uc?id=1OKLyWysHNRZnhGgz5KDHMcfcTU89snHo" width="1000"> <br />
 
 
 

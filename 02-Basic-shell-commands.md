@@ -1,5 +1,7 @@
 # ****Creating and navigating directories****
 
+###
+
 Open Terminal
 (Launch > Other > Terminal)
 

@@ -89,12 +89,29 @@ We can also direct the output files to our reports directory using the -o flag. 
 FastQC is nice in that it updates the status and tells you when each sample is complete. Not all packages will do this. You can tell the process is finished if your username pops up ready for a new command. <br />
 <img src="https://drive.google.com/uc?id=1zHGFgSKbVGUCGleaLdKvTHVSTnQ2eKt-" width="750"> <br />
 
-Cool, let's check out our reports
+Cool, let's check out our reports <br />
 `$ cd reports` <br />
 `$ ls` <br />
 `$ open <filename1_fastqc.html` <br />
 
+This last command will open the html output file in your default browser. There are a lot of green checks, which is good! First up is the basic statistics: <br />
+<img src="https://drive.google.com/uc?id=1Xh9xj39_mU3bDCa5NLzk3SV-hMYdUGQD" width="400> <br />
 
+These are all stats we expect. FastQC correctly identified Sanger sequencing on the Illumina platform. None of our sequences were considered poor enough quality to discard. Our sequencing run was 50 base pair single-read, so the sequence length makes sense and our GC content of 62% matches the genome GC content of 62.4615% (This last information is from [here](https://www.ncbi.nlm.nih.gov/genome/1912?genome_assembly_id=171819), where we will visit in the next section. <br />
+<img src="https://drive.google.com/uc?id=1cU5nrtTDPh9pYR8oveQkwxd-Rm-2QxUw" width="750"> <br />
+The quality scores for each base across the read are also really nice. The average for each position is in the top/green section (above 28), so we can proceed with the analysis. If your data dips into the middle yellow region (score 20-28), you want to be cautious about your conclusions. The bottom/red (score 0-20) suggests something has gone wrong and you may need to troubleshoot and repeat depending on the problem. Always talk to your sequencing facility- they can be very helpful and I guarantee they have seen it all! <br />
+
+Our GC content result gave us a warning, so let's look at the plot: <br />
+<img src="https://drive.google.com/uc?id=10P5gcQP57NGA3QcPGfd6M39yx9nrya2v" width="750"> <br />
+There is a sharp peak near 53% which is usually indicative of adapter dimers. The wrong adapter to DNA ratio during library preparation can result in adapters basepairing with themselves without any sample DNA. These contaminants are useless and are a common problem to check when things go wrong. However, our peak is very minor compared to the rest of the curve. We can also check if there is any funny bias across the entirety of the read with the next plot: <br />
+<img src="https://drive.google.com/uc?id=1fF7XyAtT6WP1deSJrU2vPaHm5Atf3dME" width="750"> <br />
+We see the GC bias that is due to the genome content, but base identity over the read is pretty even. It doesn't look like there is any major problem to worry about. <br />
+A nice confirmation of the experiment is when FastQC identifies the particular adapter with index specific to this sample. 
+<img src="https://drive.google.com/uc?id=1cbanuQf8iEZNIctNS-TpKSdEoFTiXjBU" width="400"> <br />
+
+If I look back at the notes for this experiment, I see we used TruSeq adapter with index 6 for this sample. Perfect! <br />
+
+We are ready to move onto the next data processing section - trimming adapters and aligning to the genome
 
 
 

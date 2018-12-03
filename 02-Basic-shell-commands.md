@@ -120,10 +120,10 @@ This only works for files, not directories. However, we can add a flag to remove
 `$ unzip <filename.zip>` <br />
 `$ gunzip <filename.gz>` <br />
 
-**Looking at gzipped file without uncompressing it** <br />
+### Looking at gzipped file without uncompressing it <br />
 
 `$ gzcat <filename.gz>` <br />
 
 ###
 
-We are ready to begin processing our data!
+## We are ready to begin processing our data!

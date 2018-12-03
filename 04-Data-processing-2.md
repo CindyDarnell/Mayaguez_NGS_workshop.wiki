@@ -1,6 +1,7 @@
 # Data processing 2: trimming and aligning reads
 
 ###
+## Trimming adapter sequences
 
 We will use the [Trim Galore](https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/) package to remove adapter sequences: <br />
 
@@ -32,6 +33,7 @@ We have:
 ** This extension is also a FASTQ file
 
 <br />
+
 `$ open parent_IP_trimmed.fq` <br />
 `$ open parent_IP.fastq_trimming_report.txt` <br />
 `$ open parent_WCE_trimmed.fq` <br />

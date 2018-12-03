@@ -87,29 +87,43 @@ Using the **mkdir** command and navigation commands, create directories with the
 
 ## Tips and other commands
 
-**Tab**: the tab key will automatically fill in file or directory names in your working directory once you start typing. If there are more than one file that begin with the same letter, you need to keep typing until they differentiate and then use tab.
+**Tab**: the tab key will automatically fill in file or directory names in your working directory once you start typing. If there are more than one file that begin with the same letter, you need to keep typing until they differentiate and then use tab. <br />
 
 **\***: the asterisk is a wildcard indictor. More on this later. <br />
 
-**Moving a file** <br />
+### Moving a file <br />
+
 `$ mv <path/to/filename> <newpath/to/filename>` <br />
+
 Your file will be gone from the original directory <br />
 
 We can also use this command to rename a file <br />
+
 `$ mv <filename1> <filename2>` <br />
 
-**Copying and pasting a file** <br />
+### Copying and pasting a file <br />
+
 `$ cp <path/to/filename1> <newpath/to/filename>` <br />
+
 Your file will be in both the original and new directories <br />
 
-**Removing a file** <br />
-`$ rm <filename>`<br />
-This only works for files, not directories. However, we can add a flag to remove directories as well. How do we figure this out? <br />
-BE CAREFUL WITH THIS ONE. IT WILL NOT PROMPT YOU. <br />
+### Removing a file <br />
 
-**Uncompressing files** <br />
+`$ rm <filename>`<br />
+
+This only works for files, not directories. However, we can add a flag to remove directories as well. How do we figure this out? <br />
+
+**BE CAREFUL WITH THIS ONE. IT WILL NOT PROMPT YOU.** <br />
+
+### Uncompressing files <br />
+
 `$ unzip <filename.zip>` <br />
 `$ gunzip <filename.gz>` <br />
 
 **Looking at gzipped file without uncompressing it** <br />
+
 `$ gzcat <filename.gz>` <br />
+
+###
+
+We are ready to begin processing our data!

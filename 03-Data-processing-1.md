@@ -1,4 +1,4 @@
-# Data Processing: raw .fastq data
+# Data Processing: raw FASTQ data
 
 ###
 

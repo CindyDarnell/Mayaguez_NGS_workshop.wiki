@@ -87,6 +87,7 @@ Bowtie2 recognized that these were unpaired (single reads) - that's always a goo
 * 52,146 (2.05%) aligned >1 times
 ** there could be multiple reasons for this. There could be rearrangements in our sample from the reference genome on NCBI. Or, as is common in genomes, there could be duplications of certain genes and there isn't enough information to determine which copy the read originated from. Again, since it is a small percentage, we don't care. 
 <br /> 
+
 ## Activity
 Align the rest of your files!
 
@@ -100,7 +101,7 @@ The next step is to convert the sam file into a bam file - a compressed binary f
 
 `$ samtools view –bS <file1.sam> > <file1.bam>` <br />
 
-<img src="https://drive.google.com/uc?id=1NMKEYXDHk2x8eGFEpC2y3kOXCdaDDLZy" width=750"> <br />
+<img src="https://drive.google.com/uc?id=1NMKEYXDHk2x8eGFEpC2y3kOXCdaDDLZy" width="750"> <br />
 
 sort
 `$ samtools sort <file1.bam> -o <file1_sorted.bam>`

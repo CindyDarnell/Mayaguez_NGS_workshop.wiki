@@ -100,7 +100,7 @@ The next step is to convert the sam file into a bam file - a compressed binary f
 
 `$ samtools view –bS <file1.sam> > <file1.bam>` <br />
 
-<img src="" width=750"> <br />
+<img src="https://drive.google.com/uc?id=1NMKEYXDHk2x8eGFEpC2y3kOXCdaDDLZy" width=750"> <br />
 
 sort
 `$ samtools sort <file1.bam> -o <file1_sorted.bam>`

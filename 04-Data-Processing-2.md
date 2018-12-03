@@ -135,7 +135,7 @@ Indexing is another process to help organize the data. We will need the index fi
 
 `$ samtools index <file1_sorted.bam> <file1_sorted.bam.bai>` <br />
 
-Activity
+## Activity
 Finish any converting, sorting and indexing
 
 ###

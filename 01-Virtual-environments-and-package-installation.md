@@ -29,5 +29,17 @@ Bioconda, the channel that has all the packages we need, is only supported on Li
 `$ conda install deeptools` <br />
 `$ conda install UCSC-fatotwobit` <br />
 
+## For Windows
+
+[VirtualBox](https://www.virtualbox.org/)
+
+[VirtualBox manual](https://www.virtualbox.org/manual/ch01.html)
+
+Install VirtualBox, set up a VirtualMachine with Unix, then follow instructions above.
+
+###
+
 These may take some time, so you may want to install these ahead of time.
+
+
 

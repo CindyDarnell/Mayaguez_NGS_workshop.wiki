@@ -1,5 +1,12 @@
 # Creating a virtual environment and installing packages with Anaconda
 
+update for Thursday Dec 6: here is a primer on virtual environments and code for creating on with Python2 <br />
+[https://realpython.com/python-virtual-environments-a-primer/](https://realpython.com/python-virtual-environments-a-primer/) <br />
+
+`$ cd` <br />
+`$ pip install virtualenv` <br />
+`$ virtualenv NGS_workshop` <br />
+
 ###
 
 Before starting, make sure your machine has
@@ -9,7 +16,7 @@ Before starting, make sure your machine has
 * [RStudio](https://www.rstudio.com/) (optional but highly recommended!)
 * [Integrative Genomics Viewer](http://software.broadinstitute.org/software/igv/)
 
-Bioconda, the channel that has all the packages we need, is only supported on Linux and Mac OSX. For Windows, we will use Miniconda instead.
+Bioconda, the channel that has all the packages we need, is only supported on Linux and Mac OSX. For Windows, use Miniconda instead.
 ***
 
 ## For Linux and Mac OSX

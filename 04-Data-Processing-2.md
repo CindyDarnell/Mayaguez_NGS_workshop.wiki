@@ -75,7 +75,7 @@ If we use the **ls** command, we can see that the **bowtie2-build** command crea
 
 First, let's check the **--help** flag for the command syntax: <br />
 
-<img src="https://drive.google.com/uc?id=16kh5L4z0jMAHNfWh3tZdgdcjlyx35K7o" width="750" <br />
+<img src="https://drive.google.com/uc?id=16kh5L4z0jMAHNfWh3tZdgdcjlyx35K7o" width="750"> <br />
 
 The basic format we will use is: <br />
 `$ bowtie2 -x <genome_name> -U <file1_trimmed.fq> -S <file1.sam>` <br />

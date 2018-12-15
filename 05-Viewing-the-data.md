@@ -128,6 +128,8 @@ If you zoom in, move around the chromosome. As you come across peaks, notice tha
 
 ###
 
+## Congratulations, you have completed the NGS workshop tutorials!
+
 ### Some last notes
 
 There are additional steps in analyzing ChIP-seq data that are outside the scope of this workshop. They include GC normalization, statistical peak calling, and peak annotation. Stay tuned for future workshops!

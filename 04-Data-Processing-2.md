@@ -57,7 +57,7 @@ First, we need to build a genome index library for Bowtie2 to use. It will take 
 
 `$ cd` <br />
 `$ cd NGS_workshop/data_processing/genome` <br />
-'$ bowtie2-build <genome.fna> <genome_name>` <br />
+`$ bowtie2-build <genome.fna> <genome_name>` <br />
 
 The genome name is what we are going to use to direct the alignment command later. I tend to use the strain name in case I use multiple strains from the same species in my research. It would look like: <br />
 

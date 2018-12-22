@@ -32,8 +32,8 @@ Bioconda, the channel that has all the packages we need, is only supported on Li
 `$ conda install trim-galore` <br />
 `$ conda install bowtie2` <br />
 `$ conda install samtools` <br />
-`$ conda install macs2` <br />
 `$ conda install deeptools` <br />
+`$ conda install bedtools` <br />
 `$ conda install UCSC-fatotwobit` <br />
 
 ## For Windows

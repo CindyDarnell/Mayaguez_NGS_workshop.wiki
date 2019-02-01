@@ -92,7 +92,7 @@ This part of the code loads the bam file. We don't need to worry about changing 
 
 `ls -l` <br />
 
-<img src="https://drive.google.com/open?id=1OvjlKy1X9xQvWpH9yk-BXXBM-MTLK9Zl" width="1000" <br />
+<img src="https://drive.google.com/open?id=1OvjlKy1X9xQvWpH9yk-BXXBM-MTLK9Zl" width="1000"> <br />
 
 Notice the new wiggle files. I made them for all of the files here. MOSAiCS names the files with fragment length (200 bp) and span (50 bp) information. Importantly, look at the file size of the .wig files compared to the .bam files. So much smaller! Now we can load multiple tracks in IGV for comparing controls discussed above. <br />
 

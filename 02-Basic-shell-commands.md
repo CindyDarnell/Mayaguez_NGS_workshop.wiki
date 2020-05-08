@@ -8,8 +8,7 @@ Type **pwd** and hit enter. <br />
 
 This prints the file path to our working directory: <br />
 
-[[screenshots/Screen Shot 2018-11-20 at 10:52:39 AM.png]]
-<img src="https://drive.google.com/uc?id=1yWIMz620u7_jw3GsmVLtlFuYG_NVZMML" width="750"> <br />
+[[https://github.com/CindyDarnell/Mayaguez_NGS_workshop/blob/master/screenshots/Screen Shot 2018-11-20 at 10.52.39 AM.png]]
 
 To create a directory, use the **mkdir** command. <br />
 
@@ -20,8 +19,7 @@ To navigate into new directory (change directory), use the **cd** command. <br /
 `$ cd new_directory` <br />
 `$ pwd` <br />
 
-<img src="https://drive.google.com/uc?id=1fGjLzXZr3CKUKX65U5IpLXaswixOT2NZ" width="750"> <br />
-
+[[https://github.com/CindyDarnell/Mayaguez_NGS_workshop/blob/master/screenshots/Screen Shot 2018-11-20 at 10.57.30 AM.png]]
 Notice the that my command line also says my working directory (Computer:working_directory User$) <br />
 
 ###
@@ -44,18 +42,15 @@ Cool. Now we move around directories, but how do we know what is in them? It'd b
 
 `$ ls` <br />
 
-<img src="https://drive.google.com/uc?id=1dJXqt2HW-Uq9uzVjAOrWwVOyFObDgRAn" width="750"> <br />
-
+[[https://github.com/CindyDarnell/Mayaguez_NGS_workshop/blob/master/screenshots/Screen Shot 2018-11-20 at 11.09.34 AM.png]]
 This is the same list we get from Finder. <br />
 
-<img src="https://drive.google.com/uc?id=12PuKwwtIN2Ul85skD6tyYVfC-lCdLGm0" width="750"> <br />
-
+[[https://github.com/CindyDarnell/Mayaguez_NGS_workshop/blob/master/screenshots/Screen Shot 2018-11-20 at 11.09.42 AM.png]]
 There is a lot more you can do with the **ls** command. To access the manual (or the manual for any default shell command), use the **man** command. <br />
 
 `$ man ls` <br />
 
-<img src="https://drive.google.com/uc?id=1X2piReRXZmv8uzZKiGzJLylOzagIDwTW" width="750"> <br />
-
+[[https://github.com/CindyDarnell/Mayaguez_NGS_workshop/blob/master/screenshots/Screen Shot 2018-11-20 at 11.16.42 AM.png]]
 Scroll up and down with arrow keys to see all the **options**. We can call these options with a flag. Flags tell the command to add this option to the default settings (or overwrite the default). Let's try one. To quit the manual view, press **q** for quit. <br />
 
 My screen is getting pretty messy, though. What if I want to **clear** it? <br />
@@ -66,18 +61,18 @@ My history is not gone. I can access all my previous commands by using the arrow
 
 Back to **ls**. Looking through the manual, the **-l** option seemed pretty interesting (note: capitalization is important! -L is a different option!) <br />
 
-<img src="https://drive.google.com/uc?id=1oOjWjNtRhSKeKRrVfzTA5cR5EhDpax35" width="750">  <br />
-<img src="https://drive.google.com/uc?id=1W_yYEQQ2Qgw1mPK3_8Nkr5WurrU6KaQP" width="750"> <br />
+[[https://github.com/CindyDarnell/Mayaguez_NGS_workshop/blob/master/screenshots/Screen Shot 2018-11-20 at 11.25.35 AM.png]] <br />
+[[https://github.com/CindyDarnell/Mayaguez_NGS_workshop/blob/master/screenshots/Screen Shot 2018-11-20 at 11.27.28 AM.png]] <br />
 
 `$ ls -l` <br />
 
-<img src="https://drive.google.com/uc?id=13UXqWkvcfNOOAkusK0I1dScI0JJQhTpe" width="750"> <br />
+[[https://github.com/CindyDarnell/Mayaguez_NGS_workshop/blob/master/screenshots/Screen Shot 2018-11-20 at 11.28.57 AM.png]] <br />
 
 ## Activity
 
 Using the **mkdir** command and navigation commands, create directories with the following structure: <br />
 
-<img src="https://drive.google.com/uc?id=1sLnefAxuqHEDlKNLB3Gk48WHWsEhoR5R" width="300"> <br />
+[[https://github.com/CindyDarnell/Mayaguez_NGS_workshop/blob/master/screenshots/Screen Shot 2018-11-25 at 9.01.59 AM.png]] <br />
 
 
 

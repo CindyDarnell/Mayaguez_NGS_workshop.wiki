@@ -8,6 +8,7 @@ Type **pwd** and hit enter. <br />
 
 This prints the file path to our working directory: <br />
 
+[[screenshots/Screen Shot 2018-11-20 at 10:52:39 AM.png]]
 <img src="https://drive.google.com/uc?id=1yWIMz620u7_jw3GsmVLtlFuYG_NVZMML" width="750"> <br />
 
 To create a directory, use the **mkdir** command. <br />
